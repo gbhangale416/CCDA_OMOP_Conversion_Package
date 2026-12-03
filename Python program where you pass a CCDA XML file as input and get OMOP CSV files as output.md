@@ -125,14 +125,4 @@ For a quick test, create the stub mapping:
 Copy-Item resources\map_stub.csv resources\map.csv
 ```
 
-This lets you test the conversion flow, but concept IDs and domain assignments will not be clinically accurate. You need a proper OMOP vocabulary crosswalk for meaningful results.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
-
-croeder/CCDA_OMOP_Conversion_Package · GitHub
-
-
-
-**My suggestion:** Start with one CCDA XML file, verify the generated CSVs, and then extend the wrapper to support multiple CCDA files.
-
-Repository: [CCDA to OMOP Conversion Package](https://github.com/croeder/CCDA_OMOP_Conversion_Package?utm_source=chatgpt.com).
+This lets you test the conversion flow.
